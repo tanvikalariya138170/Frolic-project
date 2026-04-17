@@ -1,0 +1,36 @@
+body {
+    padding-top: 70px;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://images.unsplash.com/photo-1523580846011-d3a5bc25702b");
+    background-size: cover;
+    background-position: center;
+    padding: 120px 20px;
+}
+
+.info-card, .event-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.info-card:hover, .event-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature {
+    background: #f8f9fa;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.footer {
+    padding: 20px;
+    background: #fff;
+}

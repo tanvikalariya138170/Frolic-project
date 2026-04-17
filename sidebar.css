@@ -1,0 +1,18 @@
+.sidebar {
+  width: 230px;
+  min-height: 100vh;
+  background-color: #3f7f5f; /* same as your image */
+  color: white;
+  position: fixed;
+}
+
+.sidebar .nav-link {
+  margin: 10px 0;
+  transition: 0.3s;
+}
+
+.sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+  padding-left: 10px;
+  border-radius: 5px;
+}

@@ -1,0 +1,25 @@
+body {
+  background: linear-gradient(135deg, #f0fdf4, #ffffff);
+}
+
+.about-container {
+  margin-top: 100px;
+  padding-bottom: 50px;
+}
+
+.card {
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.img-hover {
+  transition: 0.4s;
+}
+
+.img-hover:hover {
+  transform: scale(1.05);
+}
